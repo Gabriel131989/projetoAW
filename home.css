@@ -1,0 +1,626 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #43252b;
+}
+
+.cabecalho {
+    width: 100%;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+    border-bottom: 1px solid #d8bfc4;
+}
+.logo{
+display:flex;
+align-items: center;
+gap:8px;
+}
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+.logo-texto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.logo-texto h1 {
+    font-family: 'Lobster', cursive;
+    font-size: 27px;
+    color: #171313;
+    font-weight: normal;
+    line-height: 1.1;
+}
+
+.logo-texto span {
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    color: #171313;
+    letter-spacing: 0.5px;
+}
+.menu {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #33252a;
+    font-size: 14px;
+    padding: 0 30px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    border-right: 1px solid #FF847C ;
+}
+.menu a:last-child {
+    border-right:none;
+}
+.menu a:hover {
+    color: #ed5278;
+}
+ .menu a.ativo::after {
+    content: "";
+    position: absolute;
+    width: 35px;
+    height: 1px;
+    background-color: #ed5278;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.carrinho img {
+    width: 30px !important;
+    height: 30px !important;
+    object-fit: contain;
+}
+.carrinho {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    border: 1px solid #ed5278;
+    border-radius: 10px;
+}
+.banner {
+    min-height: 260px;
+    padding: 20px 45px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    border-bottom: 1px solid #888888;
+}
+
+.banner-texto {
+    position: relative;
+}
+
+.banner-texto::after {
+    content: "♡";
+    position: absolute;
+    top: 25px;
+    right: 5px;
+    font-size: 95px;
+    color: #e99aa3;
+    font-family: Georgia, serif;
+    transform: rotate(-15deg);
+}
+
+.banner-texto h2 span {
+    font-family: 'Great Vibes', cursive !important;
+    font-size: 55px;
+    font-weight: normal;
+    color: #ed5278;
+    display: inline-block;
+}
+
+
+.banner-texto p {
+    max-width: 390px;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 10px;
+    color: #45383b;
+}
+.faixa-icones {
+    width: 100%;
+    height: 65px;
+    background-color: #ed315d;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.item-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.item-icone i {
+    font-size: 32px;
+    color: #4a1823;
+}
+.botao {
+    display: inline-block;
+    margin-top: 17px;
+    padding: 11px 18px;
+    background-color: #ff8583;
+    color: white;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.botao:hover {
+    background-color: #ed5278;
+}
+
+
+/* IMAGEM DO BANNER */
+
+.banner-imagem {
+    width: 100%;
+}
+
+.banner-imagem img {
+    width: 100%;
+    height: 205px;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* =================================
+   PRODUTOS EM DESTAQUE
+================================= */
+
+.destaques {
+    padding: 25px 45px 30px;
+    text-align: center;
+}
+
+.destaques h2 {
+    font-family: 'Playfair Display', serif;
+    color: #4a1823;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 35px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+}
+
+
+/* CADA PRODUTO */
+
+.produto {
+    border: 1px solid #d7b9b9;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+}
+
+.produto img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    display: block;
+}
+
+.produto h3 {
+    color: #ed777d;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 12px;
+}
+
+.produto p {
+    font-size: 13px;
+    font-weight: 700;
+    color: #292020;
+    margin-top: 7px;
+}
+
+
+/* BOTÃO DOS PRODUTOS */
+
+.botao-produtos {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 11px 35px;
+    border: 1px solid #ed5278;
+    border-radius: 7px;
+    color: #ed5278;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.botao-produtos:hover {
+    background-color: #ed5278;
+    color: white;
+}
+
+
+/* =================================
+   BENEFÍCIOS
+================================= */
+
+.beneficios {
+    width: 100%;
+    min-height: 165px;
+    padding: 20px 30px;
+    background-color: #ed5278;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    align-items: center;
+    border-top: 1px solid #333333;
+    border-bottom: 1px solid #333333;
+}
+
+.beneficio {
+    text-align: left;
+}
+
+.beneficio span {
+    display: block;
+    font-size: 35px;
+    color: #4a1823;
+    margin-bottom: 5px;
+}
+
+.beneficio h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #29151d;
+    margin-bottom: 8px;
+}
+
+.beneficio p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #29151d;
+}
+
+
+/* =================================
+   NOVIDADES
+================================= */
+
+.novidades {
+    min-height: 155px;
+    display: grid;
+    grid-template-columns: 22% 1fr;
+    align-items: center;
+    gap: 25px;
+    border-bottom: 1px solid #888888;
+}
+
+.novidades-imagem {
+    width: 100%;
+    height: 155px;
+}
+
+.novidades-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0 70px 70px 0;
+}
+
+.novidades-conteudo {
+    text-align: center;
+    padding: 15px 35px;
+}
+
+.novidades-conteudo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: #4a1823;
+    margin-bottom: 8px;
+}
+
+.novidades-conteudo p {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+
+/* FORMULÁRIO DE E-MAIL */
+
+.novidades-conteudo form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.novidades-conteudo input {
+    width: 60%;
+    height: 38px;
+    border: 1px solid #d7b9b9;
+    border-radius: 6px;
+    padding: 0 12px;
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.novidades-conteudo input:focus {
+    border-color: #ed5278;
+}
+
+.novidades-conteudo button {
+    padding: 0 25px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ff8583;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.novidades-conteudo button:hover {
+    background-color: #ed5278;
+}
+
+
+/* =================================
+   RODAPÉ
+================================= */
+
+footer {
+    width: 100%;
+    min-height: 260px;
+    padding: 45px 40px;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1.5fr 1.3fr;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/* LOGO DO RODAPÉ */
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.footer-logo h2 {
+    font-size: 32px;
+}
+
+
+/* COLUNAS DO RODAPÉ */
+
+.footer-coluna {
+    min-height: 155px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 13px;
+    text-align: center;
+    padding: 5px 15px;
+    border-right: 1px solid #e8a6b5;
+}
+
+.footer-coluna:last-child {
+    border-right: none;
+}
+
+.footer-coluna h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #4a1823;
+    margin-bottom: 5px;
+}
+
+.footer-coluna a,
+.footer-coluna p {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.footer-coluna a:hover {
+    color: #ed5278;
+}
+
+
+/* =================================
+   DIREITOS AUTORAIS
+================================= */
+
+.direitos {
+    min-height: 48px;
+    padding: 12px;
+    background-color: #ed5278;
+    color: #ffffff;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 900px) {
+
+    .cabecalho {
+        padding: 0 15px;
+    }
+
+    .menu a {
+        padding: 0 15px;
+    }
+
+    .banner {
+        padding: 20px;
+    }
+
+    .produtos {
+        gap: 15px;
+    }
+
+    .beneficios {
+        gap: 15px;
+    }
+
+    footer {
+        padding: 30px 15px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .cabecalho {
+        height: auto;
+        min-height: 85px;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    .logo img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .logo-texto h1 {
+        font-size: 27px;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .menu a {
+        padding: 0 12px;
+        font-size: 12px;
+    }
+
+    .banner {
+        grid-template-columns: 1fr;
+        padding: 25px 18px;
+    }
+
+    .banner-texto h2 {
+        font-size: 32px;
+    }
+
+    .banner-imagem img {
+        height: 190px;
+    }
+
+    .destaques {
+        padding: 25px 15px;
+    }
+
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .produto img {
+        height: 130px;
+    }
+
+    .beneficios {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px 15px;
+    }
+
+    .novidades {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .novidades-imagem {
+        height: 160px;
+    }
+
+    .novidades-imagem img {
+        border-radius: 0;
+    }
+
+    .novidades-conteudo {
+        padding: 20px 12px;
+    }
+
+    footer {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 10px;
+    }
+
+    .footer-logo {
+        grid-column: 1 / -1;
+        justify-content: center;
+    }
+
+    .footer-coluna {
+        padding: 5px;
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .menu a {
+        padding: 0 8px;
+        font-size: 11px;
+    }
+
+    .produtos {
+        gap: 10px;
+    }
+
+    .produto h3 {
+        font-size: 11px;
+    }
+
+    .beneficio h3 {
+        font-size: 12px;
+    }
+
+}
