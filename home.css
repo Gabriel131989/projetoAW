@@ -1,5 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+:root {
+    --marrom: #623238;
+    --rosa-choque: #F03861;
+    --rosa-claro: #FF847C;
+    --pessego: #FECEA8;
+}
 * {
     margin: 0;
     padding: 0;
@@ -175,8 +181,6 @@ gap:8px;
 }
 
 
-/* IMAGEM DO BANNER */
-
 .banner-imagem {
     width: 100%;
 }
@@ -189,10 +193,6 @@ gap:8px;
     border-radius: 12px;
 }
 
-
-/* =================================
-   PRODUTOS EM DESTAQUE
-================================= */
 
 .destaques {
     padding: 25px 45px 30px;
@@ -213,8 +213,6 @@ gap:8px;
     gap: 35px;
 }
 
-
-/* CADA PRODUTO */
 
 .produto {
     border: 1px solid #d7b9b9;
@@ -249,9 +247,6 @@ gap:8px;
     margin-top: 7px;
 }
 
-
-/* BOTÃO DOS PRODUTOS */
-
 .botao-produtos {
     display: inline-block;
     margin-top: 25px;
@@ -269,10 +264,6 @@ gap:8px;
     color: white;
 }
 
-
-/* =================================
-   BENEFÍCIOS
-================================= */
 
 .beneficios {
     width: 100%;
@@ -312,10 +303,6 @@ gap:8px;
 }
 
 
-/* =================================
-   NOVIDADES
-================================= */
-
 .novidades {
     min-height: 155px;
     display: grid;
@@ -354,9 +341,6 @@ gap:8px;
     margin-bottom: 15px;
 }
 
-
-/* FORMULÁRIO DE E-MAIL */
-
 .novidades-conteudo form {
     display: flex;
     justify-content: center;
@@ -392,10 +376,6 @@ gap:8px;
 }
 
 
-/* =================================
-   RODAPÉ
-================================= */
-
 footer {
     width: 100%;
     min-height: 260px;
@@ -405,9 +385,6 @@ footer {
     align-items: center;
     gap: 20px;
 }
-
-
-/* LOGO DO RODAPÉ */
 
 .footer-logo {
     display: flex;
@@ -424,9 +401,6 @@ footer {
 .footer-logo h2 {
     font-size: 32px;
 }
-
-
-/* COLUNAS DO RODAPÉ */
 
 .footer-coluna {
     min-height: 155px;
@@ -456,15 +430,31 @@ footer {
     font-size: 11px;
     line-height: 1.5;
 }
+.footer-coluna table {
+    width: 100%;
+    border-collapse: collapse;
+    color: inherit;
+    font-size: 11px;
+}
 
+.footer-coluna caption {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.footer-coluna th,
+.footer-coluna td {
+    padding: 8px 4px;
+    text-align: left;
+    border-bottom: 1px solid #e8a6b5;
+}
+
+.footer-coluna th {
+    font-weight: bold;
+}
 .footer-coluna a:hover {
     color: #ed5278;
 }
-
-
-/* =================================
-   DIREITOS AUTORAIS
-================================= */
 
 .direitos {
     min-height: 48px;
@@ -476,151 +466,150 @@ footer {
     font-weight: 600;
 }
 
-
-/* =================================
-   RESPONSIVIDADE
-================================= */
-
 @media (max-width: 900px) {
 
-    .cabecalho {
-        padding: 0 15px;
-    }
+.cabecalho {
+    padding: 0 15px;
+}
 
-    .menu a {
-        padding: 0 15px;
-    }
+.menu a {
+     padding: 0 15px;
+ }
 
-    .banner {
-        padding: 20px;
-    }
+.banner {
+    padding: 20px;
+}
 
-    .produtos {
-        gap: 15px;
-    }
+.produtos {
+     gap: 15px;
+}
 
-    .beneficios {
-        gap: 15px;
-    }
+.beneficios {
+    gap: 15px;
+}
 
-    footer {
-        padding: 30px 15px;
-    }
+footer {
+    padding: 30px 15px;
+}
 
 }
 
-
 @media (max-width: 650px) {
 
-    .cabecalho {
-        height: auto;
-        min-height: 85px;
-        flex-wrap: wrap;
-        padding: 10px;
-    }
+.cabecalho {
+    height: auto;
+    min-height: 85px;
+    flex-wrap: wrap;
+    padding: 10px;
+}
 
-    .logo img {
-        width: 45px;
-        height: 45px;
-    }
+.logo img {
+    width: 45px;
+    height: 45px;
+}
 
-    .logo-texto h1 {
-        font-size: 27px;
-    }
+.logo-texto h1 {
+    font-size: 27px;
+}
 
-    .menu {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-    }
+.menu {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+}
 
-    .menu a {
-        padding: 0 12px;
-        font-size: 12px;
-    }
+.menu a {
+    padding: 0 12px;
+    font-size: 12px;
+}
 
-    .banner {
-        grid-template-columns: 1fr;
-        padding: 25px 18px;
-    }
+.banner {
+    grid-template-columns: 1fr;
+    padding: 25px 18px;
+}
 
-    .banner-texto h2 {
-        font-size: 32px;
-    }
+.banner-texto h2 {
+    font-size: 32px;
+}
 
-    .banner-imagem img {
-        height: 190px;
-    }
+.banner-imagem img {
+    height: 190px;
+}
 
-    .destaques {
-        padding: 25px 15px;
-    }
+.destaques {
+    padding: 25px 15px;
+}
 
-    .produtos {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
-    }
+.produtos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
 
-    .produto img {
-        height: 130px;
-    }
+.produto img {
+    height: 130px;
+}
 
-    .beneficios {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 20px 15px;
-    }
+.beneficios {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px 15px;
+}
 
-    .novidades {
-        grid-template-columns: 1fr;
-        gap: 0;
-    }
+.novidades {
+    grid-template-columns: 1fr;
+    gap: 0;
+}
 
-    .novidades-imagem {
-        height: 160px;
-    }
+.novidades-imagem {
+    height: 160px;
+}
 
-    .novidades-imagem img {
-        border-radius: 0;
-    }
+.novidades-imagem img {
+    border-radius: 0;
+}
 
-    .novidades-conteudo {
-        padding: 20px 12px;
-    }
+.novidades-conteudo {
+    padding: 20px 12px;
+}
 
-    footer {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 25px 10px;
-    }
+footer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 10px;
+}
 
-    .footer-logo {
-        grid-column: 1 / -1;
-        justify-content: center;
-    }
+.footer-logo {
+    grid-column: 1 / -1;
+    justify-content: center;
+}
 
-    .footer-coluna {
-        padding: 5px;
-    }
+.footer-coluna {
+    padding: 5px;
+}
 
 }
 
 
 @media (max-width: 380px) {
 
-    .menu a {
-        padding: 0 8px;
-        font-size: 11px;
-    }
+.menu a {
+    padding: 0 8px;
+    font-size: 11px;
+}
 
-    .produtos {
-        gap: 10px;
-    }
+.produtos {
+    gap: 10px;
+}
 
-    .produto h3 {
-        font-size: 11px;
-    }
+.produto h3 {
+    font-size: 11px;
+}
 
-    .beneficio h3 {
-        font-size: 12px;
-    }
-
+.beneficio h3 {
+    font-size: 12px;
+}
+.footer-coluna table {
+    width: 100%;
+    border-collapse: collapse;
+    color: inherit;
+    font-size: 13px;
+}
 }
