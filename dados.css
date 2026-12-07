@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+    border-bottom: 1px solid #eee;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo h2,
+.footer-logo h2 {
+    color: #321b12;
+    font-family: cursive;
+}
+.logo img{
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.logo small,
+.footer-logo small {
+    display: block;
+    text-align: left;
+    font-size: 10px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+.etapas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 45px auto 60px;
+    gap: 15px;
+}
+
+.etapa {
+    text-align: center;
+}
+
+.etapa span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #e9c29d;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.etapa p {
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.linha {
+    width: 75px;
+    height: 2px;
+    background-color: #aaa;
+    margin-bottom: 25px;
+}
+
+/* CONTEÚDO */
+.conteudo {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 80px;
+    padding: 0 5%;
+    align-items: start;
+}
+
+/* FORMULÁRIO */
+.entrega h3,
+.resumo h3 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.entrega form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d8a5a5;
+    border-radius: 8px;
+    outline: none;
+    background-color: white;
+    font-size: 13px;
+}
+
+input:focus,
+select:focus {
+    border-color: #c83e46;
+}
+
+.duas-colunas {
+    display: flex;
+    gap: 12px;
+}
+
+/* RESUMO DO PEDIDO */
+.resumo {
+    border: 1px solid #d8a5a5;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.produto,
+.valor {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 15px 0;
+    font-size: 13px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #aaa;
+    margin: 18px 0;
+}
+
+.total {
+    margin-top: 25px;
+}
+
+/* BOTÃO */
+button {
+    display: block;
+    width: 80%;
+    margin: 20px auto 0;
+    padding: 13px;
+    background-color: #c93640;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #a92530;
+}
+
+/* RODAPÉ */
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 50px 5% 20px;
+    margin-top: 100px;
+}
+
+.footer-coluna {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.footer-coluna h4 {
+    margin-bottom: 5px;
+}
+
+.footer-coluna a {
+    text-decoration: none;
+    color: #333;
+}
+
+.atendimento {
+    border-left: 2px solid #d8a5a5;
+    border-right: 2px solid #d8a5a5;
+    padding: 0 25px;
+}
+
+.direitos {
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .etapas {
+        gap: 5px;
+    }
+
+    .linha {
+        width: 20px;
+    }
+
+    .etapa span {
+        width: 38px;
+        height: 38px;
+        font-size: 17px;
+    }
+
+    .etapa p {
+        font-size: 10px;
+    }
+
+    .conteudo {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .duas-colunas {
+        gap: 8px;
+    }
+
+    footer {
+        justify-content: flex-start;
+    }
+
+    .atendimento {
+        border-right: none;
+    }
+}
+.icone-carrinho {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.cabecalho nav a img {
+    width: 25px !important;
+    height: 25px !important;
+    max-width: 25px;
+    object-fit: contain;
+    display: block;
+}
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.footer-logo h2 {
+    font-family: cursive;
+    font-size: 22px;
+    color: #321b12;
+}
+
+.footer-logo small {
+    display: block;
+    font-size: 9px;
+    text-align: center;
+}

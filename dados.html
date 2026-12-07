@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra - Docely</title>
+    <link rel="stylesheet" href="dados.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+
+    <div class="logo">
+        <img src="logo.png" alt="Docely">
+        <div>
+            <h2>Docely</h2>
+            <small>DOCERIA</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contatos</a>
+        <a href="carrinho.html">
+            <img src="carrinho.png" alt="Carrinho" class="icone-carrinho">
+        </a>
+    </nav>
+
+</header>
+
+    <main>
+
+        <section class="etapas">
+            <div class="etapa">
+                <span class="ativo">✓</span>
+                <p>Carrinho</p>
+            </div>
+
+            <div class="linha"></div>
+
+            <div class="etapa">
+                <span>2</span>
+                <p>Entrega</p>
+            </div>
+
+            <div class="linha"></div>
+
+            <div class="etapa">
+                <span>3</span>
+                <p>Pagamento</p>
+            </div>
+
+            <div class="linha"></div>
+
+            <div class="etapa">
+                <span>4</span>
+                <p>Confirmação</p>
+            </div>
+        </section>
+
+        <div class="conteudo">
+            <section class="entrega">
+                <h3>Dados de Entrega</h3>
+
+                <form>
+                    <input type="text" placeholder="Nome completo" required>
+
+                    <input type="text" placeholder="Endereço" required>
+
+                    <div class="duas-colunas">
+                        <input type="text" placeholder="Número" required>
+                        <input type="text" placeholder="Complemento (Opcional)">
+                    </div>
+
+                    <div class="duas-colunas">
+                        <input type="text" placeholder="Bairro" required>
+                        <input type="text" id="cep" placeholder="CEP">
+                    </div>
+
+                    <div class="duas-colunas">
+                        <input type="text" id="Cidade" placeholder="Cidade" readonly>
+                        <select required>
+                            <option value="">Cidade</option>
+                            <option>Água Nova</option>
+                            <option>Pau dos Ferros</option>
+                            <option>São Miguel</option>
+                            <option>Rafael Fernander</option>
+                        </select>
+                    </div>
+
+                    <input type="tel" placeholder="Telefone / WhatsApp" required>
+                </form>
+            </section>
+
+            <section class="resumo">
+
+    <h3>Resumo do pedido</h3>
+
+    <div id="lista-pedido">
+    </div>
+    <hr>
+    <div class="valor">
+        <span>Subtotal</span>
+        <span id="subtotal">R$ 0,00</span>
+    </div>
+   <div class="valor">
+    <span>Entrega</span>
+    <span>A calcular</span>
+   </div>
+   <hr>
+   <div class="valor total">
+    <strong>total</strong>
+    <strong id="total">R$ 0,00</strong>
+   </div>
+
+    <button type="button" onclick="continuarPagamento()">
+        Continuar para pagamento
+    </button>
+
+</section>
+    <footer>
+
+        <div class="footer-logo">
+            <img src="logo.png" alt="Docely">
+            <div class="nome-logo">
+                <h2>Docely</h2>
+                <small>DOCERIA</small>
+            </div>
+        </div>
+
+        <div class="footer-coluna">
+            <h4>Navegação</h4>
+            <a href="#">Home</a>
+            <a href="index.html">Produtos</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contatos</a>
+        </div>
+
+        <div class="footer-coluna atendimento">
+            <h4>Atendimentos</h4>
+            <p>(84) 99876-5432</p>
+            <p>contato@docely.com.br</p>
+            <p>Seg a Sáb 9h às 18h</p>
+        </div>
+
+        <div class="footer-coluna">
+            <h4>Redes Sociais</h4>
+            <p>◎　f　◉</p>
+        </div>
+
+        <p class="direitos">
+            © 2026 Docely Doceria. Todos os direitos reservados.
+        </p>
+
+    </footer>
+    <script>
+let carrinho = JSON.parse(
+    localStorage.getItem("carrinho")
+) || [];
+function mostrarPedido() {
+
+    let lista = document.getElementById("lista-pedido");
+
+    let subtotal = 0;
+
+    lista.innerHTML = "";
+
+    if (carrinho.length === 0) {
+        lista.innerHTML = "<p>Seu carrinho está vazio.</p>";
+    }
+    carrinho.forEach((produto, indice) => {
+        let quantidade = produto.quantidade || 1;
+        let valor = produto.preco * quantidade;
+        subtotal += valor;
+        lista.innerHTML += `
+            <div class="produto">
+                <span>
+                    ${produto.nome} (${quantidade})
+                </span>
+                <span>
+                    R$ ${valor.toFixed(2).replace(".", ",")}
+                </span>
+            </div>
+        `;
+    });
+
+    document.getElementById("subtotal").innerText =
+        "R$ " + subtotal.toFixed(2).replace(".", ",");
+
+    document.getElementById("total").innerText =
+        "R$ " + subtotal.toFixed(2).replace(".", ",");
+}
+
+mostrarPedido();
+
+    </script>
+
+</body>
+</html>
+

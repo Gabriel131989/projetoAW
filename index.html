@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docely Doceria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+               <img src="logo.png" alt="Símbolo Docely">
+
+            <div class="logo-texto">
+                <h1>Docely</h1>
+                <span>DOCERIA</span>
+            </div>
+        </div>
+        <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="#Produtos">Produtos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+            <a href="carrinho.html" class="carrinho">
+    <img src="carrinho.png" alt="Carrinho"> </a>
+        </nav>
+    </header>
+    <main id="Produtos">
+
+    <h2>Nossos<img src="coracao.png" alt="Coraçâo" class="icone-coracao">Produtos</h2>
+
+    <div class="filtros">
+
+        <button class="filtro" data-filtro="todos">Todos</button>
+        <button class="filtro" data-filtro="brigadeiros">Brigadeiros</button>
+        <button class="filtro" data-filtro="beijinhos">Beijinhos</button>
+        <button class="filtro" data-filtro="Caixas">Caixas</button>
+        <button class="filtro" data-filtro="outros">Outros</button>
+
+    </div>
+</main>
+
+        <div class="lista-produtos">
+
+            <div class="card" data-categoria="brigadeiros">
+
+                <img src="https://pilotandofogao.com.br/wp-content/uploads/2022/08/Brigadeiro-gourmet-1024x683.jpg" alt="Brigadeiro Tradicional">
+                <h3>Brigadeiro Tradicional</h3>
+                <p>R$ 2,50</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                    <p>Brigadeiro tradicional de chocolate.</p>
+                    <p>Ingredientes: leite condensado, chocolate e manteiga.</p>
+                    <p>Preço: R$ 2,50.</p>
+                </div>
+                <button class="adicionar-carrinho"
+                 data-nome="Brigadeiro Tradicional"
+                 data-preco="2.50">
+                 Adicionar ao carrinho</button>
+            </div>
+
+            <div class="card" data-categoria="brigadeiros">
+                <img src="https://i.pinimg.com/originals/02/db/b6/02dbb6a504c1e0c953a05ed68c3afb83.jpg" alt="Brigadeiro Gourmet">
+                <h3>Brigadeiro Gourmet</h3>
+                <p>R$ 3,00</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                    <p>Brigadeiro feito com chocolate nobre e ingredientes selecionados.</p>
+                    <p>Ingredientes: chocolate nobre, leite condensado e manteiga.</p>
+                </div>
+                 <button class="adicionar-carrinho"
+                     data-nome="Brigadeiro Gourmet"
+                     data-preco="3.00">
+                      Adicionar ao carrinho</button>
+            </div>
+
+            <div class="card" data-categoria="brigadeiros">
+                <img src="https://guiadacozinha.com.br/wp-content/uploads/2019/10/brigadeiro-ninho-nutella-1.jpg" alt="Brigadeiro de Ninho">
+                <h3>Brigadeiro de Ninho</h3>
+                <p>R$ 3,00</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                    <p>Brigadeiro cremoso sabor leite Ninho.</p>
+                    <p>Ingredientes: leite condensado, leite Ninho e manteiga.</p>
+                </div>
+                <button class="adicionar-carrinho"
+                     data-nome="Brigadeiro de Ninho"
+                     data-preco="3.00">
+                      Adicionar ao carrinho</button>
+            </div>
+
+            <div class="card" data-categoria="brigadeiros">
+                <img src="https://www.sabornamesa.com.br/media/k2/items/cache/a994012531a064cee191b71c491599f4_XL.jpg" alt="Brigadeiro de Nutella">
+                <h3>Brigadeiro de Nutella</h3>
+                <p>R$ 3,50</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                    <p>Brigadeiro cremoso sabor de avelã e cacau.</p>
+                    <p>Ingredientes: leite condensado, cacau e creme de avelã.</p>
+                </div>
+                <button class="adicionar-carrinho"
+                     data-nome="Brigadeiro Nutlla"
+                     data-preco="3.50">
+                      Adicionar ao carrinho</button>
+            </div>
+
+            <div class="card" data-categoria="beijinhos">
+                <img src="https://content.paodeacucar.com/wp-content/uploads/2020/10/beijinho-caseiro-capa.jpg" alt="Beijinho">
+                <h3>Beijinho</h3>
+                <p>R$ 2,50</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                    <p>Doce tradicional de coco, macio e saboroso.</p>
+                    <p>Ingredientes: leite condensado, coco e manteiga.</p>
+                </div>
+                <button class="adicionar-carrinho"
+                     data-nome="Beijinho"
+                     data-preco="2.50">
+                      Adicionar ao carrinho</button>
+            </div>
+
+            <div class="card" data-categoria="brigadeiros">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.5vgmdnR1hqqmx8Ol1-R1ogHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Cajuzinho">
+                <h3>Cajuzinho</h3>
+                <p>R$ 2,50</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                    <p>Doce de amendoim com sabor especial.</p>
+                    <p>Ingredientes: amendoim, cacau e leite condensado.</p>
+                </div>
+                <button class="adicionar-carrinho"
+                     data-nome="Cajuzinho"
+                     data-preco="2.50">
+                      Adicionar ao carrinho</button>
+            </div>
+            <div class="card produto-extra" data-categoria="beijinhos">
+                <img src="https://amoradoceria.com.br/wp-content/uploads/2023/09/receita-de-brigadeiro-de-doce-de-leite.jpg" alt="Doce de Leite">
+                <h3>Doce de Leite</h3>
+                <p>R$ 2,50</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                    <p>Doce cremoso com sabor de leite.</p>
+                    <p>Ingredientes: leite e açúcar.</p>
+                </div>
+                <button class="adicionar-carrinho"
+                     data-nome="Doce de Leite"
+                     data-preco="2.50">
+                      Adicionar ao carrinho</button>
+            </div>
+            <div class="card produto-extra" data-categoria="brigadeiros">
+                <img src="https://confeitariaemcasa.com.br/wp-content/uploads/2025/02/Brigadeiro-Oreo-A-Receita-Irresistivel-que-Vai-Conquistar-Seu-Paladar.jpg" alt="Brigadeiro Oreo">
+                <h3>Oreo</h3>
+                <p>R$ 3,00</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                    <p>Brigadeiro com pedacinhos de bolacha Oreo.</p>
+                    <p>Ingredientes: leite condensado, chocolate branco e bolacha Oreo.</p>
+                </div>
+                <button class="adicionar-carrinho"
+                     data-nome="Oreo"
+                     data-preco="3.00">
+                      Adicionar ao carrinho</button>
+            </div>
+            <div class="card produto-extra" data-categoria="outros">
+                <img src="data:image/jpeg;base64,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">
+                <h3>Brownie Gourmet</h3>
+                <p>R$ 10,00</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                    <p>Brownie de cacau com camadas de creme branco e morangos fresquinhos.</p>
+                    <p>Ingredientes: cacau, farinha de trigo, ovos, leite condensado, creme de leite e morango.</p>
+            </div>
+            <button class="adicionar-carrinho"
+                     data-nome="Brownie Gourmet"
+                     data-preco="10.00">
+                      Adicionar ao carrinho</button>
+            </div>
+            <div class="card produto-extra" data-categoria="outros">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.t0-6OKgrr6xfx29PBzR0jwAAAA?r=0&w=450&h=300&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <h3>Cupcake</h3>
+                <p>R$ 7,00</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                <p>Cupcake de chocolate macio, com cobertura cremosa de brigadeiro gourmet, decorado com chocolate e frutas vermelhas.</p>
+                <p>Ingredientes: farinha de trigo, cacau em pó, ovos, leite, manteiga, leite condensado, creme de leite, framboesa e mirtilo.</p>
+                </div>
+                <button class="adicionar-carrinho"
+                     data-nome="Cupcake"
+                     data-preco="7.00">
+                      Adicionar ao carrinho</button>
+            </div>
+            <div class="card produto-extra" data-categoria="outros">
+                <img src="https://lovefoodfeed.com/wp-content/uploads/2023/01/Macarons-px-1200-01-1.jpg">
+                <h3>Macarrons</h3>
+                <p>R$ 4,00 un</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                    <p>macarrons com casquinha crocante por fora e recheio macio e cremoso.</p>
+                    <p>Diversos sabores</p>
+                </div>
+                <button class="adicionar-carrinho"
+                     data-nome="Macarrons"
+                     data-preco="4.00">
+                      Adicionar ao carrinho</button>
+            </div>
+            <div class="card produto-extra" data-categoria="outros">
+                <img src="https://www.receitasnestle.com.br/sites/default/files/styles/recipe_detail_desktop_new/public/srh_recipes/dcb7a71331e9c1b0120a8f39826d00bf.webp?itok=8ZyK3JLu">
+                <h3>Cheesecake de Morango</h3>
+                <p>R$ 12,00</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                    <p>Cheesecake cremoso com uma base deliciosa base crocante de biscoito e cobertura de morango frescos com calda de morango.</p>
+                    <p>Doce, suave e levemente azedinho.</p>
+                </div>
+                <button class="adicionar-carrinho"
+                     data-nome="Cheescake de Morango"
+                     data-preco="12.00">
+                      Adicionar ao carrinho</button>
+            </div>
+            <div class="card produto-extra" data-categoria="Caixas">
+                <img src="https://down-br.img.susercontent.com/file/br-11134201-7qukw-levw8vwjrk7zc3">
+                <h3>Caixa de brigadeiro tradicional e beijinho</h3>
+                <p>R$ 12,00</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                <p>Caixa com 3 unidades de brigadeiro tradicional e 3 unidades de beijinho.</p>
+            </div>
+            <button class="adicionar-carrinho"
+                     data-nome="Caixa de brigadeiro tradicional e beijinho"
+                     data-preco="12.00">
+                      Adicionar ao carrinho</button>
+            </div>
+            <div class="card produto-extra" data-categoria="Caixas">
+                <img src="https://down-br.img.susercontent.com/file/br-11134207-7qukw-lfq1yunl2dobe2">
+                <h3>Caixa de brigadeiro de Nutella</h3>
+                <p>R$ 75,00</p>
+                <button class="detalhes" type="button" onclick="mostrarDetalhes(this)">Ver detalhes</button>
+                <div class="informacoes" hidden>
+                <p>Caixa com 25 unidades de brigadeiro de nutella.</p>
+                <p>caso deseja outro sabor, entrar em contato conosco.</p>
+            </div>
+            <button class="adicionar-carrinho"
+                     data-nome="Caixa de brigadeiro de Nutella"
+                     data-preco="75.00">
+                      Adicionar ao carrinho</button>
+            </div>
+
+            <div class="centralizar-botao">
+             <button id="botao-ver-mais" onclick="verMais(this)">Ver mais</button>
+         </div>
+
+        <script>
+         function mostrarDetalhes(botao) {
+        let informacoes = botao.nextElementSibling;
+        if (informacoes.hidden) {
+            informacoes.hidden = false;
+            botao.innerText = "Ver menos";
+        } else {
+            informacoes.hidden = true;
+            botao.innerText = "Ver detalhes";
+        }
+    }
+    function verMais() {
+        let produtos = document.querySelectorAll(".produto-extra");
+        let botao = document.getElementById("botao-ver-mais");
+        produtos.forEach(function(produto) {
+            produto.hidden = !produto.hidden;
+        });
+        if (produtos.length > 0 && produtos[0].hidden) {
+            botao.innerText = "Ver mais";
+        } else {
+            botao.innerText = "Ver menos";
+        }
+    }
+document.addEventListener("DOMContentLoaded", function() {
+    const botoes = document.querySelectorAll(".adicionar-carrinho");
+    botoes.forEach(function(botao) {
+        botao.addEventListener("click", function() {
+            const nome = botao.dataset.nome;
+            const preco = Number(botao.dataset.preco);
+
+            if (!nome || !Number.isFinite(preco)) {
+                alert("Erro ao identificar o produto!");
+                return;
+            }
+
+            let carrinho = JSON.parse(
+                localStorage.getItem("carrinho") || "[]"
+            );
+            const produto = carrinho.find(function(item) {
+                return item.nome === nome;
+            });
+            if (produto) {
+                produto.quantidade++;
+            } else {
+                carrinho.push({
+                    nome: nome,
+                    preco: preco,
+                    quantidade: 1
+                });
+            }
+            localStorage.setItem(
+                "carrinho",
+                JSON.stringify(carrinho)
+            );
+            alert(nome + " foi adicionado ao carrinho!");
+        });
+    });
+});
+const filtros = document.querySelectorAll(".filtro");
+const produtos = document.querySelectorAll(".lista-produtos .card");
+filtros.forEach(function(botao) {
+    botao.addEventListener("click", function() {
+        const categoria = botao.dataset.filtro;
+        produtos.forEach(function(produto) {
+            if (
+                categoria === "todos" ||
+                produto.dataset.categoria === categoria
+            ) {
+                produto.style.display = "";
+            } else {
+                produto.style.display = "none";
+            }
+        });
+    });
+});
+</script>
+
+
+</body>
+</html>
