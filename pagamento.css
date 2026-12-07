@@ -1,0 +1,336 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+:root {
+    --pink: #ed3862;
+    --coral: #ff8580;
+    --pessego: #ffc99f;
+    --marrom: #4a2028;
+    --branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--branco);
+    color: var(--marrom);
+}
+
+.cabecalho {
+    background: var(--branco);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 7%;
+    border-bottom: 1px solid var(--coral);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.logo-texto h1,
+.rodape-logo h2 {
+    font-family: 'Lobster', cursive;
+    color: var(--marrom);
+    font-size: 30px;
+}
+
+.logo-texto span,
+.rodape-logo span {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--marrom);
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--pink);
+}
+
+.carrinho img {
+    width: 25px;
+    height: 25px;
+}
+
+.pagamento {
+    padding: 45px 8%;
+    min-height: 650px;
+}
+
+.etapas {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+    font-size: 14px;
+    color: #a28d8d;
+}
+
+.etapas span {
+    padding-bottom: 10px;
+}
+
+.etapas .ativa {
+    color: var(--pink);
+    font-weight: bold;
+    border-bottom: 3px solid var(--pink);
+}
+
+.titulo {
+    text-align: center;
+    font-family: 'Lobster', cursive;
+    font-size: 40px;
+    color: var(--pink);
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: var(--marrom);
+    margin-bottom: 40px;
+}
+
+.conteudo {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 35px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.bloco-pagamento,
+.resumo {
+    padding: 30px;
+    border: 1px solid var(--pessego);
+    border-radius: 10px;
+    background: var(--branco);
+    box-shadow: 0 3px 12px #4a202810;
+    height: fit-content;
+}
+
+.bloco-pagamento h2,
+.resumo h2 {
+    color: var(--marrom);
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.opcao {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid #f0d9d0;
+    border-radius: 9px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.opcao:hover {
+    border-color: var(--coral);
+    background: #fff8f3;
+}
+
+.opcao:has(input:checked) {
+    border: 2px solid var(--pink);
+    background: #fff3f5;
+}
+
+.opcao input {
+    accent-color: var(--pink);
+    width: 17px;
+    height: 17px;
+}
+
+.icone {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--pessego);
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.icone img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+.opcao strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--marrom);
+}
+
+.opcao small {
+    color: #806a6a;
+}
+
+.aviso {
+    color: var(--coral);
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.linha,
+.total {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.linha strong {
+    text-align: right;
+}
+
+.divisoria {
+    border-top: 1px solid var(--pessego);
+    margin: 25px 0;
+}
+
+.total {
+    color: var(--pink);
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.resumo button {
+    width: 100%;
+    padding: 15px;
+    background: var(--pink);
+    color: var(--branco);
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 15px;
+}
+
+.resumo button:hover {
+    background: var(--marrom);
+}
+
+.voltar {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: var(--marrom);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.voltar:hover {
+    color: var(--pink);
+}
+
+.seguranca {
+    text-align: center;
+    font-size: 12px;
+    color: var(--coral);
+    margin-top: 22px;
+}
+
+.rodape {
+    background: var(--branco);
+    padding: 45px 8%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    border-top: 1px solid var(--coral);
+}
+
+.rodape-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.rodape-logo img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.rodape-logo h2 {
+    font-size: 28px;
+}
+
+.rodape-coluna {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rodape-coluna h3 {
+    color: var(--pink);
+    margin-bottom: 5px;
+}
+
+.rodape-coluna p,
+.rodape-coluna a {
+    color: var(--marrom);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+@media (max-width: 750px) {
+    .cabecalho {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .conteudo {
+        grid-template-columns: 1fr;
+    }
+
+    .etapas {
+        gap: 15px;
+        font-size: 12px;
+    }
+
+    .rodape {
+        flex-direction: column;
+    }
+}

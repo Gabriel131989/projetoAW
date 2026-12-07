@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento | Docely</title>
+    <link rel="stylesheet" href="pagamento.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="AaAvx8pP2IJD06RDkNmJ_Q-AaAvx8pPwieiCZVIEWXsww.jpg.jpeg" alt="Logo Docely">
+            <div class="logo-texto">
+                <h1>Docely</h1>
+                <span>DOCERIA</span>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="produto.html">Produtos</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="#contato">Contato</a>
+            <a href="carrinho.html" class="carrinho">
+                <img src="carrinho.png" alt="Carrinho">
+            </a>
+        </nav>
+    </header>
+
+    <main class="pagamento">
+
+        <div class="etapas">
+            <span>1. Carrinho</span>
+            <span>2. Entrega</span>
+            <span class="ativa">3. Pagamento</span>
+            <span>4. Confirmação</span>
+        </div>
+
+        <h1 class="titulo">Pagamento</h1>
+        <p class="subtitulo">Escolha como deseja pagar pelo seu pedido.</p>
+
+        <div class="conteudo">
+
+            <section class="bloco-pagamento">
+                <h2>Forma de pagamento</h2>
+
+                <label class="opcao">
+                    <input type="radio" name="pagamento" value="Pix">
+                    <span class="icone">
+                        <img src="pix.svg" alt="Pix">
+                    </span>
+                    <span>
+                        <strong>Pix</strong>
+                        <small>Pagamento rápido e prático</small>
+                    </span>
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="pagamento" value="Cartão de crédito">
+                    <span class="icone">
+                        <img src="cartao-credito.svg" alt="Cartão de crédito">
+                    </span>
+                    <span>
+                        <strong>Cartão de crédito</strong>
+                        <small>Pagamento com cartão de crédito</small>
+                    </span>
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="pagamento" value="Cartão de débito">
+                    <span class="icone">
+                        <img src="cartao-debito.svg" alt="Cartão de débito">
+                    </span>
+                    <span>
+                        <strong>Cartão de débito</strong>
+                        <small>Pagamento com cartão de débito</small>
+                    </span>
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="pagamento" value="Dinheiro">
+                    <span class="icone">
+                        <img src="dinheiro.svg" alt="Dinheiro">
+                    </span>
+                    <span>
+                        <strong>Dinheiro</strong>
+                        <small>Pagamento na entrega ou retirada</small>
+                    </span>
+                </label>
+
+                <p id="aviso" class="aviso">
+                    Selecione uma forma de pagamento.
+                </p>
+            </section>
+
+            <aside class="resumo">
+                <h2>Resumo do pedido</h2>
+
+                <div class="linha">
+                    <span>Subtotal</span>
+                    <strong id="subtotal">Conforme carrinho</strong>
+                </div>
+
+                <div class="linha">
+                    <span>Entrega</span>
+                    <strong id="entrega">A combinar</strong>
+                </div>
+
+                <div class="divisoria"></div>
+
+                <div class="total">
+                    <span>Total</span>
+                    <strong id="total">Conforme carrinho</strong>
+                </div>
+
+                <button onclick="confirmarPagamento()">
+                    Confirmar pagamento
+                </button>
+
+                <a href="carrinho.html" class="voltar">Voltar ao carrinho</a>
+
+                <p class="seguranca">♡ Compra segura e feita com carinho!</p>
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="rodape" id="contato">
+
+        <div class="rodape-logo">
+            <img src="AaAvx8pP2IJD06RDkNmJ_Q-AaAvx8pPwieiCZVIEWXsww.jpg.jpeg" alt="Logo Docely">
+            <div>
+                <h2>Docely</h2>
+                <span>DOCERIA</span>
+            </div>
+        </div>
+
+        <div class="rodape-coluna">
+            <h3>Navegação</h3>
+            <a href="index.html">Home</a>
+            <a href="produto.html">Produtos</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="#contato">Contato</a>
+        </div>
+
+        <div class="rodape-coluna">
+            <h3>Atendimento</h3>
+            <p>(84) 99876-5432</p>
+            <p>docelygourmet@gmail.com</p>
+            <p>Seg a Sex: 9h às 18h</p>
+        </div>
+
+        <div class="rodape-coluna">
+            <h3>Redes Sociais</h3>
+            <p>Instagram: @docely.doceria</p>
+            <p>TikTok: @docely.doceria</p>
+            <p>Facebook: Docely Doceria</p>
+        </div>
+
+    </footer>
+
+    <script src="pagamento.js"></script>
+</body>
+</html>
