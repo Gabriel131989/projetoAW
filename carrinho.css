@@ -521,7 +521,46 @@ gap:8px;
     margin-bottom: 10px;
     line-height: 1.3;
 }
+.tabela-atendimento {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10px;
+    color: #623238;
+    margin: 10px auto;
+}
 
+.tabela-atendimento caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.tabela-atendimento th,
+.tabela-atendimento td {
+    border: none;
+    border-bottom: 1px solid #FECEA8;
+    padding: 7px 4px;
+    text-align: left;
+}
+
+.tabela-atendimento th {
+    background-color: transparent;
+    font-weight: bold;
+}
+.coluna-rodape h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #623238;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.tabela-atendimento caption {
+    font-size: 10px;
+    font-weight: bold;
+    color: #623238;
+    text-align: center;
+    margin-bottom: 10px;
+}
 @media (max-width: 750px) {
 
  .pagina {
@@ -562,12 +601,7 @@ gap:8px;
  grid-template-columns: 1fr 1fr;
  margin-top: 40px;
 }
-.coluna-rodape {
-  border-right: none;
 }
-
-}
-
 @media (max-width: 480px) {
 
 .cabecalho {
@@ -647,9 +681,8 @@ gap:8px;
 
 }
 .direitos {
-    width: calc(100% + 20px);
+    width: 100%;
     min-height: 50px;
-    margin-left: -10px;
     padding: 12px;
     background-color: #F03861;
     color: #ffffff;
@@ -660,4 +693,3 @@ gap:8px;
     font-size: 12px;
     font-weight: 600;
 }
-
