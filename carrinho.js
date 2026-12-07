@@ -1,4 +1,33 @@
 
+const carrinho = JSON.parse(localStorage.getItem("carrinho") || "[]");
+
+const lista = document.querySelector(".produtos-carrinho");
+
+const modelo = document.querySelector("#modelo-produto");
+
+carrinho.forEach(function(item) {
+
+    const produto = modelo.content.firstElementChild.cloneNode(true);
+
+    produto.dataset.preco = item.preco;
+
+    produto.querySelector(".produto-info span").textContent = item.nome;
+
+    const imagem = produto.querySelector("img");
+
+    imagem.src = item.imagem;
+    imagem.alt = item.nome;
+
+    produto.querySelector(".preco").textContent =
+        "R$ " + Number(item.preco).toFixed(2).replace(".", ",");
+
+    produto.querySelector(".quantidade span").textContent =
+        item.quantidade;
+
+    lista.appendChild(produto);
+
+});
+
 const produtos = document.querySelectorAll(".produto-carrinho");
 
 let desconto = 0;
@@ -6,6 +35,8 @@ let desconto = 0;
 function atualizarCarrinho() {
 
     let total = 0;
+
+    const itens = [];
 
     produtos.forEach(function(produto) {
 
@@ -24,11 +55,32 @@ function atualizarCarrinho() {
 
             total = total + subtotal;
 
+            itens.push({
+
+                nome: produto.querySelector(".produto-info span").textContent,
+
+                imagem: produto.querySelector("img").getAttribute("src"),
+
+                preco: preco,
+
+                quantidade: quantidade
+
+            });
+
         }
 
     });
 
+    localStorage.setItem("carrinho", JSON.stringify(itens));
+
+    document.querySelector("#carrinho-vazio").hidden =
+        itens.length !== 0;
+
+    document.querySelector(".finalizar").disabled =
+        itens.length === 0;
+
     const valorDesconto = total * desconto;
+
     const totalFinal = total - valorDesconto;
 
     const linhas = document.querySelectorAll(".linha-resumo");
@@ -65,7 +117,8 @@ produtos.forEach(function(produto) {
         }
 
     });
- botoes[1].addEventListener("click", function() {
+
+    botoes[1].addEventListener("click", function() {
 
         let quantidade = Number(numero.textContent);
 
@@ -125,17 +178,17 @@ opcoesEntrega.forEach(function(opcao) {
 
     opcao.addEventListener("change", function() {
 
-    const entrega = document.querySelectorAll(".linha-resumo")[2];
+        const entrega = document.querySelectorAll(".linha-resumo")[2];
 
-    if (opcao.value === "retirada" && opcao.checked) {
+        if (opcao.value === "retirada" && opcao.checked) {
 
-        entrega.querySelector("span:last-child").textContent = "Grátis";
+            entrega.querySelector("span:last-child").textContent = "Grátis";
 
-    } else if (opcao.checked) {
+        } else if (opcao.checked) {
 
-        entrega.querySelector("span:last-child").textContent = "A combinar";
+            entrega.querySelector("span:last-child").textContent = "A combinar";
 
-    }
+        }
 
     });
 

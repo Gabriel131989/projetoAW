@@ -1,289 +1,265 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-  <head>
+<head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width-device-width initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Doceria - Carrinho</title>
-<link rel="stylesheet" href="carrinho.css">
+    <link rel="stylesheet" href="carrinho.css">
 </head>
 <body>
     <header class="cabecalho">
-      <div class="logo">
-          <img src="logo.jpeg" alt="Símbolo Docely">
-     <div class="logo-texto">
-          <h1>Docely</h1>
-         <span>DOCERIA</span>
-     </div>
-   </div>
- <nav class="menu">
- <a href="home.html">Home</a>
-<a href="produtos.html#destaques">Produtos</a>
- <a href="sobre.html#sobre">Sobre</a>
-  <a href="contato.html#contato">Contato</a>
- </nav>
-     <a href="carrinho.html" class="carrinho">
-           <img src="carrinho (1).png" alt="Carrinho">
-     </a>
-     </header>
+        <div class="logo">
+            <img src="logo.jpeg" alt="Símbolo Docely">
+            <div class="logo-texto">
+                <h1>Docely</h1>
+                <span>DOCERIA</span>
+            </div>
+        </div>
 
-  <main>
+<nav class="menu">
+         <a href="home.html">Home</a>
+        <a href="index.html#Produtos">Produtos</a>
+        <a href="sobre.html#sobre">Sobre</a>
+         <a href="contato.html#contato">Contato</a>
+        </nav>
+
+        <a href="carrinho.html" class="carrinho">
+            <img src="carrinho (1).png" alt="Carrinho">
+        </a>
+    </header>
+
+<main>
 
     <section class="titulo-carrinho">
- <h1>Seu Carrinho</h1>
+        <h1>Seu Carrinho</h1>
 
-    <div class="coracao">
-    <span></span>
-         ♡
-    <span></span>
-    </div>
+        <div class="coracao">
+            <span></span>
+            ♡
+            <span></span>
+        </div>
 
- <p>Confira seus produtos antes de finalizar o pedido.</p>
-  </section>
+        <p>Confira seus produtos antes de finalizar o pedido.</p>
+    </section>
 
+    <div class="conteudo-carrinho">
 
-  <div class="conteudo-carrinho">
+        <div class="lado-produtos">
 
-    <div class="lado-produtos">
+            <section class="produtos-carrinho">
 
-     
-<section class="produtos-carrinho">
-<div class="titulos-produtos">
-    <span>Produto</span>
-    <span>Preço</span>
-    <span>Quantidade</span>
-    <span>Subtotal</span>
-</div>
+                <div class="titulos-produtos">
+                    <span>Produto</span>
+                    <span>Preço</span>
+                    <span>Quantidade</span>
+                    <span>Subtotal</span>
+                </div>
 
-<div class="produto-carrinho" data-preco="3">
+                <template id="modelo-produto">
 
-    <div class="produto-info">
-        <img src="cheesecake.jpg" alt="Cheesecake de Morango">
-        <span>Cheesecake de Morango</span>
-    </div>
+                    <div class="produto-carrinho">
 
-    <span class="preco">R$ 3,00</span>
+                        <div class="produto-info">
+                            <img alt="">
+                            <span></span>
+                        </div>
 
-    <div class="quantidade">
-        <button type="button">-</button>
-        <span>3</span>
-        <button type="button">+</button>
-    </div>
+                        <span class="preco"></span>
 
-    <span class="subtotal">R$ 9,00</span>
+                        <div class="quantidade">
+                            <button type="button">-</button>
+                            <span>1</span>
+                            <button type="button">+</button>
+                        </div>
 
-    <button type="button" class="excluir">
-        <span class="lixeira"></span>
-    </button>
+                        <span class="subtotal"></span>
 
-</div>
+                        <button type="button" class="excluir">
+                            <span class="lixeira"></span>
+                        </button>
 
-<div class="produto-carrinho" data-preco="25">
+                    </div>
 
-    <div class="produto-info">
-        <img src="12un.jpg" alt="Caixa Docely">
-        <span>Caixa Docely 12 un.</span>
-    </div>
+                </template>
 
-    <span class="preco">R$ 25,00</span>
+                <p id="carrinho-vazio" hidden>
+                    Seu carrinho está vazio.
+                </p>
 
-    <div class="quantidade">
-        <button type="button">-</button>
-        <span>2</span>
-        <button type="button">+</button>
-    </div>
+            </section>
 
-    <span class="subtotal">R$ 50,00</span>
+            <a href="index.html#Produtos" class="continuar">
+                <span>←</span>
+                Continuar comprando
+            </a>
 
-    <button type="button" class="excluir">
-        <span class="lixeira"></span>
-    </button>
+            <section class="cupom">
 
-</div>
+                <div class="texto-cupom">
+                    <strong>Tem um cupom?</strong>
+                </div>
 
-<div class="produto-carrinho" data-preco="7">
+                <form class="campo-cupom" id="form-cupom">
+                    <input type="text" id="codigo-cupom" placeholder="Digite seu código promocional">
+                    <button type="submit">Aplicar</button>
+                </form>
 
-    <div class="produto-info">
-        <img src="brownie.jpg" alt="Brownie recheado">
-        <span>Brownie recheado</span>
-    </div>
+                <p id="mensagem-cupom"></p>
 
-    <span class="preco">R$ 7,00</span>
+            </section>
 
-    <div class="quantidade">
-        <button type="button">-</button>
-        <span>1</span>
-        <button type="button">+</button>
-    </div>
+            <section class="forma-entrega">
 
-    <span class="subtotal">R$ 7,00</span>
+                <h2>Forma de entrega</h2>
 
-    <button type="button" class="excluir">
-        <span class="lixeira"></span>
-    </button>
+                <div class="opcoes-entrega">
 
-</div>
+                    <div class="opcoes">
 
-</section>
+                        <label>
+                            <input type="radio" name="entrega" value="domicilio" checked>
+                            <span>
+                                <strong>Entrega em domicílio</strong>
+                                <small>Receba seu pedido no endereço informado.</small>
+                            </span>
+                        </label>
 
+                        <label>
+                            <input type="radio" name="entrega" value="retirada">
+                            <span>
+                                <strong>Retirada na loja</strong>
+                                <small>Retire seu pedido sem custo de entrega.</small>
+                            </span>
+                        </label>
 
- <a href="home.html#produtos" class="continuar">
- <span>←</span>
- Continuar comprando
- </a>
+                    </div>
 
- <section class="cupom">
+                    <a href="dados.html" class="escolher-endereco">
+                        <span class="pin">●</span>
+                        <span>Escolher endereço</span>
+                        <strong>⟶</strong>
+                    </a>
 
-  <div class="texto-cupom">
-   <strong>Tem um cupom?</strong>
-</div>
+                </div>
 
-<form class="campo-cupom" id="form-cupom">
-    <input type="text" id="codigo-cupom" placeholder="Digite seu código promocional">
-    <button type="submit">Aplicar</button>
-</form>
+            </section>
 
-<p id="mensagem-cupom"></p>
-   </section>
+        </div>
 
-<section class="forma-entrega">
+        <aside class="lateral-resumo">
 
- <h2>Forma de entrega</h2>
+            <div class="resumo-pedido">
 
-<div class="opcoes-entrega">
+                <h2>Resumo do pedido</h2>
 
-  <div class="opcoes">
+                <div class="linha-resumo">
+                    <span>Subtotal</span>
+                    <strong>R$ 0,00</strong>
+                </div>
 
-<label>
-  <input type="radio" name="entrega" value="domicilio" checked>
-     <span>
-   <strong>Entrega em domicílio</strong>
-  <small>Receba seu pedido no endereço informado.</small>
-        </span>
-     </label>
+                <div class="linha-resumo">
+                    <span>Desconto</span>
+                    <span>R$ 0,00</span>
+                </div>
 
- <label>
-   <input type="radio" name="entrega" value="retirada">
- <span>
- <strong>Retirada na loja</strong>
-    <small>Retire seu pedido sem custo de entrega.</small>
-  </span>
-</label>
-  </div>
+                <div class="linha-resumo">
+                    <span>Entrega</span>
+                    <span>Calcular</span>
+                </div>
 
-   <a href="dados.html" class="escolher-endereco">
-<span class="pin">●</span>
- <span>Escolher endereço</span>
-    <strong>⟶</strong>
-     </a>
- </div>
- </section>
-</div>
+                <div class="linha-total">
+                    <strong>Total</strong>
+                    <strong>R$ 0,00</strong>
+                </div>
 
- <aside class="lateral-resumo">
+                <button type="button" class="finalizar">
+                    Finalizar compra
+                </button>
 
-  <div class="resumo-pedido">
+                <div class="compra-segura">
 
-  <h2>Resumo do pedido</h2>
+                    <span class="cadeado">🔒</span>
 
-<div class="linha-resumo">
-     <span>Subtotal</span>
-   <strong>R$ 66,00</strong>
-         </div>
+                    <div>
+                        <strong>Compra segura</strong>
+                        <small>Seus dados são protegidos durante todo o processo.</small>
+                    </div>
 
-  <div class="linha-resumo">
-      <span>Desconto</span>
-     <span>R$ 0,00</span>
-</div>
+                </div>
 
-  <div class="linha-resumo">
-   <span>Entrega</span>
-    <span>Calcular</span>
-  </div>
-
- <div class="linha-total">
- <strong>Total</strong>
-  <strong>R$ 66,00</strong>
- </div>
-
-     <button type="button" class="finalizar" onclick="window.location.href='pagamento.html'">
-         Finalizar compra
-     </button>
-
-<div class="compra-segura">
-
-<span class="cadeado">🔒</span>
-
- <div>
-    <strong>Compra segura</strong>
-<small>Seus dados são protegidos durante todo o processo.</small>
- </div>
-       </div>
             </div>
-              </aside>
-                  </div>
-                       </main>
 
- <footer class="rodape">
+        </aside>
 
- <div class="logo-rodape">
-    <img src="logo.jpeg" alt="Docely Doceria">
-  </div>
+    </div>
 
-  <div class="coluna-rodape">
-     <h3>Navegação</h3>
-      <a href="home.html">Home</a>
-    <a href="index.html#produtos">Produtos</a>
-     <a href="sobre.html#sobre">Sobre</a>
-      <a href="contato.html#contato">Contato</a>
- </div>
+</main>
 
-<div class="coluna-rodape">
+<footer class="rodape">
 
-    <h3>Informações</h3>
+    <div class="logo-rodape">
+        <img src="logo.jpeg" alt="Docely Doceria">
+    </div>
 
-    <table class="tabela-atendimento">
-        <caption>Atendimento da Docely</caption>
+    <div class="coluna-rodape">
+        <h3>Navegação</h3>
+        <a href="home.html">Home</a>
+        <a href="index.html#Produtos">Produtos</a>
+        <a href="sobre.html#sobre">Sobre</a>
+        <a href="contato.html#contato">Contato</a>
+    </div>
 
-        <thead>
-            <tr>
-                <th>Informação</th>
-                <th>Descrição</th>
-            </tr>
-        </thead>
+    <div class="coluna-rodape">
 
-        <tbody>
-            <tr>
-                <td>Telefone</td>
-                <td>(84) 99876-5432</td>
-            </tr>
-            <tr>
-                <td>E-mail</td>
-                <td>docelygourmet@gmail.com</td>
-            </tr>
-            <tr>
-                <td>Endereço</td>
-                <td>Rua São João, nº 125, Centro, Pau dos Ferros - RN</td>
-            </tr>
-            <tr>
-                <td>Funcionamento</td>
-                <td>Segunda a sábado</td>
-            </tr>
-        </tbody>
-    </table>
+        <h3>Informações</h3>
 
-</div>
+        <table class="tabela-atendimento">
 
-  <div class="coluna-rodape">
-       <h3>Redes Sociais</h3>
-      <p>Instagram: @docely.doceria</p>
-    <p>TikTok: @docely.doceria</p>
-    <p>Facebook: Docely Doceria</p>
-</div>
- </footer>
+            <caption>Atendimento da Docely</caption>
+
+            <thead>
+                <tr>
+                    <th>Informação</th>
+                    <th>Descrição</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Telefone</td>
+                    <td>(84) 99876-5432</td>
+                </tr>
+                <tr>
+                    <td>E-mail</td>
+                    <td>docelygourmet@gmail.com</td>
+                </tr>
+                <tr>
+                    <td>Endereço</td>
+                    <td>Rua São João, nº 125, Centro, Pau dos Ferros - RN</td>
+                </tr>
+                <tr>
+                    <td>Funcionamento</td>
+                    <td>Segunda a sábado</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <div class="coluna-rodape">
+        <h3>Redes Sociais</h3>
+        <p>Instagram: @docely.doceria</p>
+        <p>TikTok: @docely.doceria</p>
+        <p>Facebook: Docely Doceria</p>
+    </div>
+
+</footer>
+
 <div class="direitos">
     © 2026 Docely. Todos os direitos reservados.
 </div>
-    </div>
-    <script src="carrinho.js"></script>
+
+<script src="carrinho.js"></script>
 </body>
 </html>
