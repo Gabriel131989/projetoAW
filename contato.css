@@ -1,0 +1,109 @@
+.logo-texto h1 {
+    font-family: 'Lobster', cursive;
+    font-size: 27px;
+    color: var(--marrom);
+    font-weight: normal;
+    line-height: 1.1;
+}
+
+.logo-texto span {
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    color: var(--marrom);
+    letter-spacing: 0.5px;
+}
+.contato {
+    background-color: #ffffff;
+}
+
+.contato-titulo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contato-titulo h1 {
+    color: #623238;
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+}
+
+.contato-titulo p {
+    color: #623238;
+    font-size: 16px;
+}
+
+.contato-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 50px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.contato-informacoes {
+    background-color: #FECEA8;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.contato-informacoes h2,
+.formulario-contato h2 {
+    color: #623238;
+    margin-bottom: 20px;
+}
+
+.contato-informacoes p {
+    color: #623238;
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+.formulario-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario-contato label {
+    color: #623238;
+    font-weight: bold;
+}
+
+.formulario-contato input,
+.formulario-contato textarea {
+    padding: 12px;
+    border: 1px solid #FF847C;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.formulario-contato textarea {
+    resize: vertical;
+}
+
+.formulario-contato button {
+    background-color: #F03861;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.formulario-contato button:hover {
+    background-color: #623238;
+}
+
+@media (max-width: 768px) {
+
+    .contato-conteudo {
+        grid-template-columns: 1fr;
+    }
+
+    .contato {
+        padding: 35px 5%;
+    }
+
+}

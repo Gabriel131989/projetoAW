@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
 * {
@@ -9,7 +10,7 @@
 body {
     font-family: Arial, sans-serif;
     background-color: #ffffff;
-    color: #43252b;
+    color: #623238;
 }
 
 .cabecalho {
@@ -19,7 +20,7 @@ body {
     align-items: center;
     justify-content: space-between;
     padding: 0 35px;
-    border-bottom: 1px solid #d8bfc4;
+    border-bottom: 1px solid #FECEA8;
 }
 .logo{
 display:flex;
@@ -40,7 +41,7 @@ gap:8px;
 .logo-texto h1 {
     font-family: 'Lobster', cursive;
     font-size: 27px;
-    color: #171313;
+    color: #623238;
     font-weight: normal;
     line-height: 1.1;
 }
@@ -48,7 +49,7 @@ gap:8px;
 .logo-texto span {
     font-family: Arial, sans-serif;
     font-size: 8px;
-    color: #171313;
+    color: #623238;
     letter-spacing: 0.5px;
 }
 .menu {
@@ -59,7 +60,7 @@ gap:8px;
 
 .menu a {
     text-decoration: none;
-    color: #33252a;
+    color: #623238;
     font-size: 14px;
     padding: 0 30px;
     height: 45px;
@@ -72,14 +73,14 @@ gap:8px;
     border-right:none;
 }
 .menu a:hover {
-    color: #ed5278;
+    color: #F03861;
 }
  .menu a.ativo::after {
     content: "";
     position: absolute;
     width: 35px;
     height: 1px;
-    background-color: #ed5278;
+    background-color: #F03861;
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
@@ -96,7 +97,7 @@ gap:8px;
     display: flex;
     align-items: center;
     align-content: center;
-    border: 1px solid #ed5278;
+    border: 1px solid #F03861;
     border-radius: 10px;
 }
 .titulo-carrinho {
@@ -106,7 +107,7 @@ gap:8px;
 
 .titulo-carrinho h1 {
     font-size: 22px;
-    color: #ff4268;
+    color: #F03861;
     font-weight: bold;
 }
 
@@ -115,7 +116,7 @@ gap:8px;
     justify-content: center;
     align-items: center;
     gap: 10px;
-    color: #d99ba7;
+    color: #FF847C;
     font-size: 31px;
     line-height: 35px;
 }
@@ -123,11 +124,11 @@ gap:8px;
 .coracao span {
     width: 70px;
     height: 2px;
-    background-color: #c9c9c9;
+    background-color: #FECEA8;
 }
 
 .titulo-carrinho p {
-    color: #ff7373;
+    color: #F03861;
     font-size: 12px;
     margin-top: 7px;
 }
@@ -151,14 +152,14 @@ gap:8px;
     align-items: center;
     text-align: center;
     height: 28px;
-    color: #ff4268;
+    color: #F03861;
     font-size: 11px;
     font-weight: bold;
 }
 
 .produto-carrinho {
     min-height: 75px;
-    border: 1px solid #777;
+    border: 1px solid #FECEA8;
     border-radius: 4px;
     display: grid;
     grid-template-columns: 2fr 0.8fr 1.2fr 0.8fr 18px;
@@ -184,7 +185,7 @@ gap:8px;
 }
 
 .produto-info span {
-    color: #ed7777;
+    color: #FF847C;
     font-size: 9px;
 }
 
@@ -198,7 +199,7 @@ gap:8px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border: 1px solid #333;
+    border: 1px solid #623238;
     height: 23px;
     width: 74px;
     margin: auto;
@@ -229,7 +230,7 @@ gap:8px;
 .lixeira {
     width: 8px;
     height: 10px;
-    border: 1px solid #999;
+    border: 1px solid #623238;
     border-top: none;
     position: relative;
     display: block;
@@ -241,7 +242,7 @@ gap:8px;
     position: absolute;
     width: 11px;
     height: 1px;
-    background-color: #999;
+    background-color: #623238;
     top: -3px;
     left: -2px;
 }
@@ -251,7 +252,7 @@ gap:8px;
     position: absolute;
     width: 4px;
     height: 2px;
-    border: 1px solid #999;
+    border: 1px solid #623238;
     border-bottom: none;
     top: -6px;
     left: 1px;
@@ -263,20 +264,20 @@ gap:8px;
     align-items: center;
     gap: 10px;
     text-decoration: none;
-    color: #ff4268;
+    color: #F03861;
     font-size: 15px;
     font-weight: bold;
     margin: 13px 5px 20px;
 }
 
 .continuar span {
-    color: #222;
+    color: #623238;
     font-size: 22px;
 }
 
 
 .cupom {
-    border: 1px solid #ff7777;
+    border: 1px solid #FF847C;
     border-radius: 4px;
     padding: 10px;
     margin-bottom: 17px;
@@ -284,7 +285,7 @@ gap:8px;
 
 .texto-cupom strong {
     font-size: 10px;
-    color: #593333;
+    color: #623238;
 }
 
 .campo-cupom {
@@ -299,7 +300,7 @@ gap:8px;
     min-width: 0;
     height: 17px;
     padding: 3px 7px;
-    border: 1px solid #555;
+    border: 1px solid #623238;
     border-radius: 3px;
     font-size: 9px;
 }
@@ -308,21 +309,21 @@ gap:8px;
     width: 82px;
     height: 18px;
     background-color: white;
-    border: 1px solid #555;
+    border: 1px solid #623238;
     border-radius: 4px;
     font-size: 9px;
     cursor: pointer;
 }
 
 .forma-entrega {
-    border: 1px solid #ff7777;
+    border: 1px solid #FF847C;
     border-radius: 4px;
     padding: 10px;
 }
 
 .forma-entrega h2 {
     font-size: 11px;
-    color: #593333;
+    color: #623238;
     margin-bottom: 8px;
 }
 
@@ -346,7 +347,7 @@ gap:8px;
 }
 
 .opcoes input {
-    accent-color: #ff4268;
+    accent-color: #F03861;
     margin-top: 2px;
 }
 
@@ -362,7 +363,7 @@ gap:8px;
 }
 
 .escolher-endereco {
-    border-left: 1px solid #555;
+    border-left: 1px solid #623238;
     min-height: 55px;
     display: flex;
     justify-content: center;
@@ -370,7 +371,7 @@ gap:8px;
     gap: 8px;
     padding-left: 8px;
     text-decoration: none;
-    color: #ff7373;
+    color: #F03861;
     font-size: 9px;
 }
 
@@ -380,7 +381,7 @@ gap:8px;
 }
 
 .pin {
-    color: #111;
+    color: #623238;
     font-size: 19px;
 }
 
@@ -395,7 +396,7 @@ gap:8px;
 
 .resumo-pedido {
     background-color: white;
-    border: 1px solid #999;
+    border: 1px solid #FECEA8;
     border-radius: 5px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
     overflow: hidden;
@@ -403,10 +404,10 @@ gap:8px;
 
 .resumo-pedido h2 {
     text-align: center;
-    color: #ff4268;
+    color: #F03861;
     font-size: 13px;
     padding: 12px 3px;
-    border-bottom: 2px solid #aaa;
+    border-bottom: 2px solid #FECEA8;
 }
 
 .linha-resumo {
@@ -422,18 +423,18 @@ gap:8px;
 }
 
 .linha-total {
-    border-top: 2px solid #222;
+    border-top: 2px solid #623238;
     margin: 0 8px;
     padding: 10px 0;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    color: #ff4268;
+    color: #F03861;
     font-size: 16px;
 }
 
 .linha-total strong:last-child {
-    color: #111;
+    color: #623238;
     font-size: 17px;
 }
 
@@ -442,7 +443,7 @@ gap:8px;
     margin: 0 12px;
     padding: 6px 2px;
     background-color: white;
-    border: 1px solid #555;
+    border: 1px solid #623238;
     border-radius: 3px;
     font-size: 9px;
     cursor: pointer;
@@ -457,12 +458,12 @@ gap:8px;
 
 .cadeado {
     font-size: 19px;
-    color: #777;
+    color: #FF847C;
 }
 
 .compra-segura strong {
     display: block;
-    color: #ff4268;
+    color: #F03861;
     font-size: 9px;
 }
 
@@ -496,7 +497,7 @@ gap:8px;
 
 .coluna-rodape {
     min-height: 100px;
-    border-right: 1px solid #ff7777;
+    border-right: 1px solid #FF847C;
     padding: 0 12px;
     text-align: center;
 }
@@ -506,7 +507,7 @@ gap:8px;
 }
 
 .coluna-rodape h3 {
-    color: #593333;
+    color: #623238;
     font-size: 13px;
     margin-bottom: 12px;
 }
@@ -514,7 +515,7 @@ gap:8px;
 .coluna-rodape a,
 .coluna-rodape p {
     display: block;
-    color: #222;
+    color: #623238;
     text-decoration: none;
     font-size: 9px;
     margin-bottom: 10px;
@@ -628,7 +629,7 @@ gap:8px;
     align-items: center;
     text-align: center;
     height: 35px;
-    color: #ff4268;
+    color: #F03861;
     font-size: 12px;
     font-weight: bold;
 }
@@ -640,16 +641,17 @@ gap:8px;
 
 .escolher-endereco {
      border-left: none;
-    border-top: 1px solid #555;
+    border-top: 1px solid #623238;
     padding-top: 10px;
 }
+
 }
 .direitos {
     width: calc(100% + 20px);
     min-height: 50px;
     margin-left: -10px;
     padding: 12px;
-    background-color: #ed5278;
+    background-color: #F03861;
     color: #ffffff;
     display: flex;
     align-items: center;
@@ -658,3 +660,4 @@ gap:8px;
     font-size: 12px;
     font-weight: 600;
 }
+

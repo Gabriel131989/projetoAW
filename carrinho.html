@@ -19,7 +19,7 @@
  <a href="home.html">Home</a>
 <a href="produtos.html#destaques">Produtos</a>
  <a href="sobre.html#sobre">Sobre</a>
-  <a href="home.html#contato">Contato</a>
+  <a href="contato.html#contato">Contato</a>
  </nav>
      <a href="carrinho.html" class="carrinho">
            <img src="carrinho (1).png" alt="Carrinho">
@@ -137,10 +137,12 @@
    <strong>Tem um cupom?</strong>
 </div>
 
-<div class="campo-cupom">
-       <input type="text" placeholder="Digite seu código promocional">
-     <button type="button">Aplicar</button>
- </div>
+<form class="campo-cupom" id="form-cupom">
+    <input type="text" id="codigo-cupom" placeholder="Digite seu código promocional">
+    <button type="submit">Aplicar</button>
+</form>
+
+<p id="mensagem-cupom"></p>
    </section>
 
 <section class="forma-entrega">
@@ -152,7 +154,7 @@
   <div class="opcoes">
 
 <label>
-    <input type="radio" name="entrega" checked>
+  <input type="radio" name="entrega" value="domicilio" checked>
      <span>
    <strong>Entrega em domicílio</strong>
   <small>Receba seu pedido no endereço informado.</small>
@@ -160,7 +162,7 @@
      </label>
 
  <label>
-   <input type="radio" name="entrega">
+   <input type="radio" name="entrega" value="retirada">
  <span>
  <strong>Retirada na loja</strong>
     <small>Retire seu pedido sem custo de entrega.</small>
