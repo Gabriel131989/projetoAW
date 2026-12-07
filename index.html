@@ -252,79 +252,134 @@
          </div>
 
         <script>
-         function mostrarDetalhes(botao) {
-        let informacoes = botao.nextElementSibling;
-        if (informacoes.hidden) {
-            informacoes.hidden = false;
-            botao.innerText = "Ver menos";
-        } else {
-            informacoes.hidden = true;
-            botao.innerText = "Ver detalhes";
-        }
-    }
-    function verMais() {
-        let produtos = document.querySelectorAll(".produto-extra");
-        let botao = document.getElementById("botao-ver-mais");
-        produtos.forEach(function(produto) {
-            produto.hidden = !produto.hidden;
-        });
-        if (produtos.length > 0 && produtos[0].hidden) {
-            botao.innerText = "Ver mais";
-        } else {
-            botao.innerText = "Ver menos";
-        }
-    }
-document.addEventListener("DOMContentLoaded", function() {
-    const botoes = document.querySelectorAll(".adicionar-carrinho");
-    botoes.forEach(function(botao) {
-        botao.addEventListener("click", function() {
-            const nome = botao.dataset.nome;
-            const preco = Number(botao.dataset.preco);
+function mostrarDetalhes(botao) {
 
-            if (!nome || !Number.isFinite(preco)) {
-                alert("Erro ao identificar o produto!");
-                return;
-            }
+    let informacoes = botao.nextElementSibling;
+
+    if (informacoes.hidden) {
+
+        informacoes.hidden = false;
+
+        botao.innerText = "Ver menos";
+
+    } else {
+
+        informacoes.hidden = true;
+
+        botao.innerText = "Ver detalhes";
+
+    }
+}
+
+function verMais() {
+
+    let produtos = document.querySelectorAll(".produto-extra");
+
+    let botao = document.getElementById("botao-ver-mais");
+
+    produtos.forEach(function(produto) {
+
+        produto.hidden = !produto.hidden;
+
+    });
+
+    if (produtos.length > 0 && produtos[0].hidden) {
+
+        botao.innerText = "Ver mais";
+
+    } else {
+
+        botao.innerText = "Ver menos";
+
+    }
+
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    const botoes = document.querySelectorAll(".adicionar-carrinho");
+
+    botoes.forEach(function(botao) {
+
+        botao.addEventListener("click", function() {
+
+            const card = botao.closest(".card");
+
+            const nome = card.querySelector("h3").textContent.trim();
+
+            const imagem = card.querySelector("img").getAttribute("src");
+
+            const preco = Number(botao.dataset.preco);
 
             let carrinho = JSON.parse(
                 localStorage.getItem("carrinho") || "[]"
             );
+
             const produto = carrinho.find(function(item) {
-                return item.nome === nome;
+
+                return item.nome === nome && item.preco === preco;
+
             });
+
             if (produto) {
-                produto.quantidade++;
+
+                produto.quantidade = produto.quantidade + 1;
+
             } else {
+
                 carrinho.push({
+
                     nome: nome,
+
                     preco: preco,
+
+                    imagem: imagem,
+
                     quantidade: 1
+
                 });
+
             }
-            localStorage.setItem(
-                "carrinho",
-                JSON.stringify(carrinho)
-            );
-            alert(nome + " foi adicionado ao carrinho!");
+
+            localStorage.setItem("carrinho", JSON.stringify(carrinho));
+
+            window.location.href = "carrinho.html";
+
         });
+
     });
+
 });
+
 const filtros = document.querySelectorAll(".filtro");
+
 const produtos = document.querySelectorAll(".lista-produtos .card");
+
 filtros.forEach(function(botao) {
+
     botao.addEventListener("click", function() {
+
         const categoria = botao.dataset.filtro;
+
         produtos.forEach(function(produto) {
+
             if (
                 categoria === "todos" ||
                 produto.dataset.categoria === categoria
             ) {
+
                 produto.style.display = "";
+
             } else {
+
                 produto.style.display = "none";
+
             }
+
         });
+
     });
+
 });
 </script>
 
