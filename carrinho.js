@@ -141,22 +141,9 @@ opcoesEntrega.forEach(function(opcao) {
 
 });
 
-document.querySelector(".escolher-endereco").addEventListener("click", function(event) {
-
-    event.preventDefault();
-
-    alert("Informe seu endereço ao finalizar o pedido.");
-
-});
-
-
 document.querySelector(".finalizar").addEventListener("click", function() {
 
-    if (confirm("Deseja realmente finalizar sua compra?")) {
-
-        alert("Pedido confirmado! Obrigada por comprar na Docely.");
-
-    }
+    window.location.href = "pagamento.html";
 
 });
 
