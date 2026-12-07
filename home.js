@@ -1,7 +1,5 @@
 
-/* =================================
-   CADASTRO DE E-MAIL
-================================= */
+
 
 const formulario = document.querySelector(".novidades-conteudo form");
 
@@ -22,10 +20,6 @@ formulario.addEventListener("submit", function(evento) {
 });
 
 
-/* =================================
-   NAVEGAÇÃO DO MENU
-================================= */
-
 const linksMenu = document.querySelectorAll(".menu a");
 
 linksMenu.forEach(function(link) {
@@ -42,10 +36,6 @@ linksMenu.forEach(function(link) {
 
 });
 
-
-/* =================================
-   ANIMAÇÃO DOS PRODUTOS
-================================= */
 
 const produtos = document.querySelectorAll(".produto");
 
